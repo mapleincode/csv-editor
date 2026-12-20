@@ -1,2 +1,4 @@
 node_modules
-.gitignore
+.gitignore.DS_Store
+Thumbs.db
+desktop.ini
